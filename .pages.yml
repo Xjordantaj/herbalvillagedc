@@ -1,0 +1,76 @@
+# Pages CMS settings for the Herbal Village website.
+# Pages CMS (https://pagescms.org) lets the owner edit the site from a web page;
+# every save is a commit to this repository, and GitHub Pages republishes the site.
+
+media:
+  input: images
+  output: /images
+  categories: [image]
+  rename: safe
+
+content:
+  - name: products
+    label: Products
+    type: file
+    path: data/products.json
+    format: json
+    list: true
+    fields:
+      - name: name
+        label: Product name
+        type: string
+        required: true
+      - name: image
+        label: Photo
+        type: image
+        description: Best size is 800 x 600 pixels (4:3). Upload a photo or pick one already uploaded.
+      - name: category
+        label: Category
+        type: string
+        description: Products with the same category are grouped under one filter button.
+      - name: price
+        label: Price (UGX)
+        type: number
+        description: Leave as 0 to show "Ask for price".
+      - name: inStock
+        label: In stock
+        type: boolean
+        default: true
+      - name: desc
+        label: Short description
+        type: string
+        description: One line shown on the product card.
+      - name: about
+        label: Full description
+        type: text
+        description: Shown on the product page.
+      - name: pack
+        label: Pack size
+        type: string
+      - name: benefits
+        label: Good for
+        type: text
+        description: One item per line. Shown as a list on the product page.
+      - name: ingredients
+        label: Ingredients
+        type: string
+      - name: storage
+        label: Storage
+        type: string
+      - name: use
+        label: How to use
+        type: text
+      - name: care
+        label: Safety information
+        type: text
+      - name: kind
+        label: Drawing used when there is no photo
+        type: select
+        default: box
+        options:
+          values:
+            - { value: bottle, label: Pill bottle }
+            - { value: syrup, label: Syrup bottle }
+            - { value: box, label: Box or pack }
+            - { value: herb, label: Herbal }
+            - { value: bandage, label: First aid }
