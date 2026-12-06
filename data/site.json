@@ -1,0 +1,147 @@
+{
+  "title": "Herbal Village",
+  "description": "Herbal Village is a pharmacy and distributor in Kampala, Uganda. Medicines, herbal and wellness products.",
+  "header_name": "Herbal Village",
+  "logo": "images/logo.png",
+  "hero": {
+    "eyebrow": "Pharmacy and distribution · Kampala",
+    "headline_first": "Herbal",
+    "headline_second": "Village",
+    "lede": "Medicine you can trust, close to home. We supply medicines and health products to families, clinics and shops across Kampala. Call or come in and ask us anything.",
+    "products_button": "See our products",
+    "status_label": "Right now in Kampala",
+    "address": "Herbal Village, Kampala, Uganda"
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "heading": "Everyday medicine and bulk supply",
+    "intro": "Whether you need one box for the family or a regular order for a clinic, we can help.",
+    "items": [
+      {
+        "title": "Prescription medicines",
+        "text": "Bring your prescription and we will fill it."
+      },
+      {
+        "title": "Over-the-counter remedies",
+        "text": "Pain relief, cold and flu, stomach and skin care."
+      },
+      {
+        "title": "Herbal and wellness products",
+        "text": "Natural health products for daily use."
+      },
+      {
+        "title": "Wholesale and bulk supply",
+        "text": "Regular stock for clinics, shops and institutions."
+      },
+      {
+        "title": "Delivery around Kampala",
+        "text": "Call us to arrange a delivery to your door."
+      },
+      {
+        "title": "Help with your medicine",
+        "text": "Ask how to take it, what to avoid and when to see a doctor."
+      }
+    ]
+  },
+  "products": {
+    "eyebrow": "Our products",
+    "heading": "What we sell",
+    "intro": "Prices are in Ugandan shillings. Stock changes, so call us to confirm before you come.",
+    "empty_message": "Our product list is being updated. Call us on {phone} to ask what is in stock."
+  },
+  "order": {
+    "eyebrow": "How to order",
+    "heading": "Order in four steps",
+    "intro": "You do not need an account. Tell us what you need and we will take care of the rest.",
+    "steps": [
+      {
+        "title": "Pick your products",
+        "text": "Look through the list above and note the product names and how many you need."
+      },
+      {
+        "title": "Message us",
+        "text": "Tap Order on WhatsApp on any product page and the message is already written for you. You can also call us during opening hours."
+      },
+      {
+        "title": "We confirm",
+        "text": "We reply with stock, price and how you can pay."
+      },
+      {
+        "title": "Receive your order",
+        "text": "Collect it from us in Kampala, or ask for delivery around Kampala. Clinics and shops can ask about bulk supply."
+      }
+    ],
+    "note": "The WhatsApp button opens a chat with us if WhatsApp is on your phone or computer. If it does not open, message or call {phone} and give us the product names."
+  },
+  "hours": {
+    "eyebrow": "Opening hours",
+    "heading": "Open weekdays, 8:00 am to 5:30 pm",
+    "intro": "We are closed on Saturday and Sunday.",
+    "timezone_note": "All times are East Africa Time (Kampala).",
+    "days": [
+      {
+        "day": "Monday",
+        "closed": false,
+        "open": "08:00",
+        "close": "17:30"
+      },
+      {
+        "day": "Tuesday",
+        "closed": false,
+        "open": "08:00",
+        "close": "17:30"
+      },
+      {
+        "day": "Wednesday",
+        "closed": false,
+        "open": "08:00",
+        "close": "17:30"
+      },
+      {
+        "day": "Thursday",
+        "closed": false,
+        "open": "08:00",
+        "close": "17:30"
+      },
+      {
+        "day": "Friday",
+        "closed": false,
+        "open": "08:00",
+        "close": "17:30"
+      },
+      {
+        "day": "Saturday",
+        "closed": true,
+        "open": "08:00",
+        "close": "17:30"
+      },
+      {
+        "day": "Sunday",
+        "closed": true,
+        "open": "08:00",
+        "close": "17:30"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Get in touch",
+    "heading": "Call, write or visit",
+    "intro": "The quickest way to reach us is by phone during opening hours.",
+    "phone_display": "0762 252 774",
+    "phone_number": "256762252774",
+    "email": "herbalvillagedc@gmail.com",
+    "location": "Kampala, Uganda",
+    "hours_summary": "Monday to Friday, 8:00 am to 5:30 pm",
+    "whatsapp_order_message": "Hello Herbal Village, I would like to place an order.",
+    "whatsapp_question_message": "Hello Herbal Village, I have a question."
+  },
+  "social": {
+    "facebook": "https://www.facebook.com/",
+    "instagram": "https://www.instagram.com/",
+    "tiktok": "https://www.tiktok.com/"
+  },
+  "footer": {
+    "disclaimer": "The information on this page is general. It does not replace advice from a doctor or pharmacist.",
+    "copyright": "© 2026 Herbal Village, Kampala"
+  }
+}

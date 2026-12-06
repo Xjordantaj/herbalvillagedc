@@ -1,4 +1,5 @@
 # Pages CMS settings for the Herbal Village website.
+# Two things can be edited: "Site content" (all the words, hours, contact and social links) and "Products".
 # Pages CMS (https://pagescms.org) lets the owner edit the site from a web page;
 # every save is a commit to this repository, and GitHub Pages republishes the site.
 
@@ -74,3 +75,116 @@ content:
             - { value: box, label: Box or pack }
             - { value: herb, label: Herbal }
             - { value: bandage, label: First aid }
+
+  - name: site
+    label: Site content
+    type: file
+    path: data/site.json
+    format: json
+    fields:
+      - name: title
+        label: Browser tab title
+        type: string
+      - name: description
+        label: Short description for Google
+        type: text
+      - name: header_name
+        label: Business name (top left and in order messages)
+        type: string
+      - name: logo
+        label: Logo
+        type: image
+      - name: hero
+        label: Top of the page
+        type: object
+        fields:
+          - { name: eyebrow, label: Small line above the headline, type: string }
+          - { name: headline_first, label: Headline, first word, type: string, description: "Shown in white." }
+          - { name: headline_second, label: Headline, second word, type: string, description: "Shown in gold." }
+          - { name: lede, label: Introduction, type: text }
+          - { name: products_button, label: Products button text, type: string }
+          - { name: status_label, label: Label above open/closed status, type: string }
+          - { name: address, label: Address line, type: string }
+      - name: services
+        label: Services
+        type: object
+        fields:
+          - { name: eyebrow, label: Small heading, type: string }
+          - { name: heading, label: Heading, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - name: items
+            label: Services list
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Service name, type: string }
+              - { name: text, label: Short description, type: string }
+      - name: products
+        label: Products section
+        type: object
+        fields:
+          - { name: eyebrow, label: Small heading, type: string }
+          - { name: heading, label: Heading, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - { name: empty_message, label: Message when there are no products, type: text, description: "Write {phone} to insert the phone number." }
+      - name: order
+        label: How to order
+        type: object
+        fields:
+          - { name: eyebrow, label: Small heading, type: string }
+          - { name: heading, label: Heading, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - name: steps
+            label: Steps
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Step title, type: string }
+              - { name: text, label: Step description, type: text }
+          - { name: note, label: Note under the steps, type: text, description: "Write {phone} to insert the phone number." }
+      - name: hours
+        label: Opening hours
+        type: object
+        fields:
+          - { name: eyebrow, label: Small heading, type: string }
+          - { name: heading, label: Heading, type: string, description: "Write this by hand to match the hours below." }
+          - { name: intro, label: Introduction, type: text }
+          - { name: timezone_note, label: Time zone note, type: string }
+          - name: days
+            label: Hours for each day
+            type: object
+            list: true
+            description: "Keep the seven days. Tick Closed for days you do not open. Times use 24 hours, for example 08:00 and 17:30. The open/closed status on the page follows these hours."
+            fields:
+              - { name: day, label: Day, type: select, options: { values: [Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday] } }
+              - { name: closed, label: Closed all day, type: boolean }
+              - { name: open, label: Opens at, type: string, description: "For example 08:00" }
+              - { name: close, label: Closes at, type: string, description: "For example 17:30" }
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: eyebrow, label: Small heading, type: string }
+          - { name: heading, label: Heading, type: string }
+          - { name: intro, label: Introduction, type: text }
+          - { name: phone_display, label: Phone number as shown, type: string, description: "For example 0762 252 774" }
+          - { name: phone_number, label: Phone number for calls and WhatsApp, type: string, description: "International format, numbers only. For example 256762252774" }
+          - { name: email, label: Email address, type: string }
+          - { name: location, label: Location, type: string }
+          - { name: hours_summary, label: Hours line in the Find us box, type: string }
+          - { name: whatsapp_order_message, label: WhatsApp message for the Order button, type: text }
+          - { name: whatsapp_question_message, label: WhatsApp message for the Contact button, type: text }
+      - name: social
+        label: Social media links
+        type: object
+        description: "Paste the full address of each page. Leave one empty to hide its button."
+        fields:
+          - { name: facebook, label: Facebook, type: string }
+          - { name: instagram, label: Instagram, type: string }
+          - { name: tiktok, label: TikTok, type: string }
+      - name: footer
+        label: Footer
+        type: object
+        fields:
+          - { name: disclaimer, label: Notice, type: text }
+          - { name: copyright, label: Copyright line, type: string }
