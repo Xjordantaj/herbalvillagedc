@@ -2,7 +2,7 @@
   "title": "Herbal Village",
   "description": "Herbal Village is a pharmacy and distributor in Kampala, Uganda. Medicines, herbal and wellness products.",
   "header_name": "Herbal Village",
-  "logo": "images/logo.png",
+  "logo": "/images/logo.png",
   "hero": {
     "eyebrow": "Pharmacy and distribution · Kampala",
     "headline_first": "Herbal",
@@ -117,7 +117,7 @@
       },
       {
         "day": "Sunday",
-        "closed": true,
+        "closed": false,
         "open": "08:00",
         "close": "17:30"
       }
