@@ -117,7 +117,7 @@
       },
       {
         "day": "Sunday",
-        "closed": false,
+        "closed": true,
         "open": "08:00",
         "close": "20:00"
       }
